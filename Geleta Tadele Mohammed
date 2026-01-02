@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geleta Tadele Mohammed | Academic Profile</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Times New Roman', Times, serif; line-height: 1.6; color: #333; max-width: 850px; margin: auto; padding: 40px; background-color: #fdfdfd; }
+        header { border-bottom: 2px solid #1a5276; padding-bottom: 20px; margin-bottom: 30px; text-align: center; }
+        h1 { color: #1a5276; margin-bottom: 5px; }
+        h2 { color: #1a5276; border-bottom: 1px solid #ddd; padding-top: 20px; }
+        .statement { font-style: italic; background: #f9f9f9; padding: 15px; border-left: 5px solid #1a5276; margin: 20px 0; }
+        .contact { font-size: 0.9em; font-weight: bold; }
+        .pub-list { list-style-type: none; padding: 0; }
+        .pub-item { margin-bottom: 15px; }
+        .skill-tag { display: inline-block; background: #eee; padding: 4px 10px; border-radius: 4px; margin: 3px; font-size: 0.85em; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Geleta Tadele Mohammed</h1>
+    <p>Lecturer of Mathematics, Arba Minch University</p>
+    <div class="contact">
+        Email: geletah2016@gmail.com | Phone: +251 920 170 202
+    </div>
+</header>
+
+<div class="statement">
+    "NO one is complete. I want to upgrade my self until my death."
+</div>
+
+<section>
+    <h2>Professional Experience</h2>
+    <p><strong>Lecturer</strong> | Arba Minch University <span style="float:right">2011 – Present</span></p>
+    <ul>
+        <li>Teaching undergraduate students and mentoring researchers.</li>
+        <li>Specializing in Optimization and Computational Mathematics.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <p><strong>MSc in Mathematics (Optimization)</strong> | Addis Ababa University <br> <em>CGPA: 3.86/4.00</em></p>
+    <p><strong>BSc in Mathematics</strong> | Addis Ababa University <br> <em>CGPA: 3.76/4.00</em></p>
+</section>
+
+<section>
+    <h2>Selected Publications</h2>
+    <ul class="pub-list">
+        <li class="pub-item">1. <strong>New Algorithm for N-jobs on M-machine Flow Shop Scheduling Problems</strong>. <em>Applied and Computational Mathematics Journal</em>, 2016.</li>
+        <li class="pub-item">2. <strong>The Modified Sequential Linear Goal Programming Method for Solving Multiple Objectives Linear Programming Problems</strong>. <em>Pure and Applied Mathematics Journal</em>, 2016.</li>
+        <li class="pub-item">3. <strong>Special Case Algorithm for N-jobs M-machines Flow Shop Scheduling Problems</strong>. <em>Applied and Computational Mathematics Journal</em>, 2017.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Technical Expertise</h2>
+    <div class="skill-tags">
+        <span class="skill-tag">MATLAB</span> <span class="skill-tag">LaTeX</span> 
+        <span class="skill-tag">C++</span> <span class="skill-tag">Mathematica</span> 
+        <span class="skill-tag">SPSS</span> <span class="skill-tag">Numerical Analysis</span>
+    </div>
+</section>
+
+<footer style="margin-top: 50px; text-align: center; font-size: 0.8em; color: #777;">
+    &copy; 2026 Geleta Tadele Mohammed | Arba Minch, Ethiopia
+</footer>
+
+</body>
+</html>
